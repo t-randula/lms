@@ -1,0 +1,9 @@
+c:\users\trand\onedrive\documents\visual studio 2012\Projects\library\library\bin\Debug\library.exe.config
+c:\users\trand\onedrive\documents\visual studio 2012\Projects\library\library\bin\Debug\library.exe
+c:\users\trand\onedrive\documents\visual studio 2012\Projects\library\library\bin\Debug\library.pdb
+c:\users\trand\onedrive\documents\visual studio 2012\Projects\library\library\obj\Debug\library.csprojResolveAssemblyReference.cache
+c:\users\trand\onedrive\documents\visual studio 2012\Projects\library\library\obj\Debug\library.Form1.resources
+c:\users\trand\onedrive\documents\visual studio 2012\Projects\library\library\obj\Debug\library.Properties.Resources.resources
+c:\users\trand\onedrive\documents\visual studio 2012\Projects\library\library\obj\Debug\library.csproj.GenerateResource.Cache
+c:\users\trand\onedrive\documents\visual studio 2012\Projects\library\library\obj\Debug\library.exe
+c:\users\trand\onedrive\documents\visual studio 2012\Projects\library\library\obj\Debug\library.pdb
